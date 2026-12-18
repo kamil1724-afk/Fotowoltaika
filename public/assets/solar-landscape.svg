@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 590" role="img" aria-labelledby="title desc">
+<title id="title">Ilustracja instalacji fotowoltaicznej na domu</title>
+<desc id="desc">Koncepcyjny widok domu z panelami słonecznymi na tle zielonego krajobrazu.</desc>
+<defs>
+ <linearGradient id="sky" x2=".22" y2="1"><stop stop-color="#aac8bf"/><stop offset=".62" stop-color="#dce4c9"/><stop offset="1" stop-color="#f4d7a4"/></linearGradient>
+ <linearGradient id="land" x2=".8" y2="1"><stop stop-color="#a1b48b"/><stop offset="1" stop-color="#526e53"/></linearGradient>
+ <linearGradient id="roof" x2=".8" y2="1"><stop stop-color="#546962"/><stop offset="1" stop-color="#283d38"/></linearGradient>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#f3e2be"/><stop offset="1" stop-color="#c1a477"/></linearGradient>
+ <linearGradient id="pv" x2="1" y2="1"><stop stop-color="#526f78"/><stop offset=".45" stop-color="#294751"/><stop offset="1" stop-color="#182e39"/></linearGradient>
+ <linearGradient id="win" x2="1" y2="1"><stop stop-color="#8ba99d"/><stop offset="1" stop-color="#354d45"/></linearGradient>
+ <pattern id="texture" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M1 2h1m4 5h1" stroke="#1b362b" opacity=".14" stroke-width=".7"/></pattern>
+ <pattern id="siding" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M0 10h11" stroke="#9e845c" opacity=".45"/></pattern>
+ <g id="tree"><path d="M0 0v48" stroke="#635c42" stroke-width="5"/><path d="M0-51L-20-10h9l-17 25h56L11-10h9z" fill="#47644c"/><path d="M0-51L-20-10h9l-17 25H0z" fill="#607957"/></g>
+</defs>
+<path d="M0 0h760v590H0z" fill="url(#sky)"/>
+<circle cx="605" cy="93" r="52" fill="#fbe4a9" opacity=".92"/>
+<path d="M12 95q65-18 134 0m-85 12q45-10 91-2M388 60q41-10 80-4" fill="none" stroke="#f6f1d8" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+<path d="M0 264q83-56 166-33t160-4 170-32 160 19 104-31v195H0z" fill="#a3b69b"/>
+<path d="M0 289q95-43 189-27t162-23 160 1 152-26 97 12v175H0z" fill="#819a7e"/>
+<path d="M0 335q112-51 218-32t201-12 170-12 171-12v323H0z" fill="url(#land)"/>
+<path d="M0 411q111-43 247-25t259-38 254-4v246H0z" fill="#87966b"/>
+<path d="M0 496q106-42 230-38t254-38 276-18v188H0z" fill="#6f825d"/>
+<path d="M82 493l273-144 323 75-244 155z" fill="#b9ac8b"/>
+<path d="M120 467l239-121 289 65-230 139z" fill="#4a5943" opacity=".28"/>
+<g opacity=".95"><use href="#tree" transform="translate(48 350) scale(.8)"/><use href="#tree" transform="translate(77 346) scale(1.15)"/><use href="#tree" transform="translate(682 334) scale(.92)"/><use href="#tree" transform="translate(716 345) scale(1.25)"/><use href="#tree" transform="translate(650 347) scale(.66)"/></g>
+<!-- House, drawn in perspective -->
+<path d="M130 286l238 55v141l-238-55z" fill="url(#wall)"/>
+<path d="M130 286l238 55v141l-238-55z" fill="url(#siding)"/>
+<path d="M368 341l250-100v141L368 482z" fill="#b99f76"/>
+<path d="M130 286l103-112 135 167z" fill="#e1c99f"/>
+<path d="M141 282l90-97 119 146z" fill="url(#siding)"/>
+<path d="M229 164l252 57 150 20-262 107z" fill="url(#roof)"/>
+<path d="M116 286l115-124 145 179-10 11-134-167-102 111z" fill="#536159"/>
+<path d="M231 162l252 57 148 22-263 105z" fill="url(#roof)"/>
+<path d="M231 162l252 57" stroke="#819084" stroke-width="4"/>
+<!-- Solar array -->
+<g fill="url(#pv)" stroke="#a3b4aa" stroke-width="1.5" stroke-linejoin="round">
+<path d="M252 177l35 8 40 48-36-8z"/><path d="M292 186l35 8 40 48-36-8z"/><path d="M332 195l35 8 40 48-36-8z"/><path d="M372 204l35 8 40 48-36-8z"/><path d="M412 213l35 8 40 48-36-8z"/><path d="M452 222l35 8 40 48-36-8z"/>
+<path d="M295 231l36 8 40 48-36-8z"/><path d="M335 240l36 8 40 48-36-8z"/><path d="M375 249l36 8 40 48-36-8z"/><path d="M415 258l36 8 40 48-36-8z"/><path d="M455 267l36 8 40 48-36-8z"/>
+</g>
+<g stroke="#86a4a2" stroke-width=".7" opacity=".8" fill="none">
+<path d="M265 180l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8 M305 189l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8 M345 198l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8 M385 207l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8 M425 216l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8 M465 225l40 48m-27-45l40 48m-50-31l35 8m-21 8l35 8"/>
+<path d="M308 234l40 48m-27-45l40 48m-50-31l36 8m-21 8l36 8 M348 243l40 48m-27-45l40 48m-50-31l36 8m-21 8l36 8 M388 252l40 48m-27-45l40 48m-50-31l36 8m-21 8l36 8 M428 261l40 48m-27-45l40 48m-50-31l36 8m-21 8l36 8 M468 270l40 48m-27-45l40 48m-50-31l36 8m-21 8l36 8"/>
+</g>
+<path d="M155 323l75 17v56l-75-17z" fill="#374c42"/><path d="M160 330l65 15v43l-65-15z" fill="url(#win)"/>
+<path d="M192 336v44" stroke="#d1c7a6" stroke-width="3"/>
+<path d="M264 348l43 10v87l-43-10z" fill="#6a5942"/><path d="M270 356l31 7v61l-31-7z" fill="url(#win)"/>
+<path d="M393 355l87-35v59l-87 35z" fill="#344a40"/><path d="M400 360l73-29v43l-73 29z" fill="url(#win)"/><path d="M437 345v44" stroke="#c1b99b" stroke-width="3"/>
+<path d="M518 303l70-28v54l-70 28z" fill="#344a40"/><path d="M524 308l58-23v39l-58 23z" fill="url(#win)"/>
+<g fill="#687d53"><ellipse cx="104" cy="466" rx="33" ry="12"/><ellipse cx="340" cy="499" rx="28" ry="10"/><ellipse cx="606" cy="403" rx="35" ry="12"/></g>
+<g fill="#c6bd85" opacity=".7"><path d="M39 511l5-16 3 16 6-13 2 14z"/><path d="M611 511l5-18 3 17 7-14 1 16z"/><path d="M90 551l5-18 3 17 7-14 1 16z"/></g>
+<path d="M0 0h760v590H0z" fill="url(#texture)"/>
+</svg>
